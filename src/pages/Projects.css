@@ -1,0 +1,107 @@
+.projects-page {
+    min-height: 100vh;
+    padding-top: 80px;
+}
+
+.page-header {
+    padding: var(--space-20) 0 var(--space-12);
+    background: linear-gradient(180deg,
+            var(--color-bg-secondary) 0%,
+            var(--color-bg-primary) 100%);
+    text-align: center;
+}
+
+.page-title {
+    font-size: var(--text-6xl);
+    font-weight: 900;
+    margin-bottom: var(--space-4);
+}
+
+.page-subtitle {
+    font-size: var(--text-xl);
+    color: var(--color-text-secondary);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.filter-section {
+    margin-bottom: var(--space-12);
+}
+
+.filter-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    color: var(--color-text-secondary);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: var(--space-4);
+}
+
+.filter-buttons {
+    display: flex;
+    gap: var(--space-3);
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: var(--space-3) var(--space-6);
+    background: var(--color-bg-elevated);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+    color: var(--color-text-secondary);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.filter-btn:hover {
+    border-color: var(--color-accent-purple);
+    color: var(--color-text-primary);
+}
+
+.filter-btn.active {
+    background: var(--gradient-primary);
+    border-color: transparent;
+    color: var(--color-text-primary);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: var(--space-8);
+}
+
+.no-projects {
+    text-align: center;
+    padding: var(--space-20);
+    color: var(--color-text-muted);
+    font-size: var(--text-lg);
+}
+
+@media (max-width: 768px) {
+    .projects-page {
+        padding-top: 70px;
+    }
+
+    .page-header {
+        padding: var(--space-12) 0 var(--space-8);
+    }
+
+    .page-title {
+        font-size: var(--text-4xl);
+    }
+
+    .page-subtitle {
+        font-size: var(--text-base);
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+    }
+}
